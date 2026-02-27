@@ -1,0 +1,20 @@
+/* 1 Descendannt selector(tagName space tagName) */
+.coml li { 
+    list-style: none;
+}
+.combl a {
+    text-decoration: none;
+    color: dodgerblue;
+}
+/* 2 Child combinator (tagName > child) */
+.comb2 > p{
+ color: red;
+}
+/* 3 Adjacent sibling (tagName + sibling) */
+.comb3+li{
+    color: blueviolet;
+}
+/* 4 General sibling (tagName ~ sibling ) */
+.comb4~li{
+    color: dodgerblue;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>2-dasrs</title>
+</head>
+<body>
+    <h1>Combinators - selektorlar combinatsiyasi</h1>
+    <ul>
+        <li>Descendant</li>
+        <li>child</li>
+        <li>Abjacent sibling</li>
+        <li>Geniral sibling</li>
+    </ul>
+    <hr>
+    <!-- 1-Descendant selektor (space) -->
+     <!-- ul (box) ichidagi barcha (a,p,h1-h6,li) ga tasir qiladi -->
+    <nav>
+        <ul class="comb1">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+        </ul>
+        <hr>
+        
+
+    </nav>
+    <!-- 2 child combonotor(>tagName ) -->
+         <!-- div (box) ning faqat to`g`ridan to`g`i p bolasi -->
+    <div class="comb2">
+            <p>Sarvar</p>
+            <p>Abror</p>
+            <div>
+                <p>Axror</p>
+                <p>Donyor</p>
+            </div>
+    </div> <hr>
+<!-- 3 Abjacent sibling (+)opa singil-->
+ <!--  tagdan ketin keladigan + bitta li ga -->
+   <ul>
+    <li class="comb3"> Laylo opa</li>
+    <li>Fotima singil</li>
+    <li>Zura singil</li>
+   </ul>
+   <!-- 4 Geniral sibling (~)-->
+    <!-- tag dan keyin keladigan hamma li -->
+     <ul><li class="comb4">Shuxrat aka</li>
+    <li>Shavkat uka</li>
+    <li>Sharif uka</li>
+</ul>
+<hr><hr>
+<h2>Practice</h2>
+<ul>
+<li class="vazif1">Junior</li>
+<li>Middle</li>
+<li>Senior</li>
+</ul>
+<ul>
+    <li class="vazif2">first Item</li>
+    <li>Second Item</li>
+    <li>Third Item</li>
+</ul>
+<div class="vazif3">
+    <h4 class="vazif4">Title</h4>
+    <p>Paragrf 1</p>
+    <p>Paragrf 2</p>
+</div>
+<div class="vazif5">
+    <p>Direct child</p>
+    <div>
+    <p>NesParagr1</p>
+    <p>NesParagr2</p>
+</div>
+    
+  </div>
+
+
+
+    
+</body>
+</html>

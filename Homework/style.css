@@ -1,0 +1,95 @@
+.secti1 {
+    background-color: gray;
+}
+.contPhon {
+    padding: 20px;
+    display: flex;
+    gap: 40px; 
+    margin: 10px;
+          
+    }
+    .contSams {
+      width: 260px;
+      background-color: white;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .con15Ult {
+      width: 260px;
+      background-color: orange;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .contPix {
+     width: 260px;
+      background-color: rgb(44, 191, 235);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .phone {
+        color: blue;
+    }
+    .name {
+        color: red;
+    }
+    .secti2  {
+    background-color: gray;
+    color: white;
+  }
+    button {
+    background-color : black;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    }
+    .contAcces {
+       display: flex;
+       padding: 20px;
+       gap: 40px; 
+       margin: 10px;
+       background-color: gray;
+    }
+    .ass1{
+        color: red;
+    }
+    .nm1 {
+        color: blue;
+    }
+    .watch {
+        width: 260px;
+        display: flex;
+        padding: 12px;
+        flex-direction: column;
+        background-color: aqua;
+        border-radius: 12px;
+    }
+    .airPods {
+        width: 260;
+        display: flex;
+        padding: 12px;
+        flex-direction: column;
+        background-color: white;
+        border-radius: 8px;
+      }
+    .powerBank {
+        width: 260px;
+        display: flex;
+        padding: 12px;
+        flex-direction: column;
+        background-color: orange;
+        border-radius: 8px;
+    }
+
+    
